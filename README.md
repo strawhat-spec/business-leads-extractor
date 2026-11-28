@@ -6,7 +6,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/status-production--ready-brightgreen)
 
-**Author:** [@strawxhat_07](https://github.com/strawhat-spec) · **Repo:** [business-leads-extractor](https://github.com/strawxhat_07/business-leads-extractor)
+**Author:** [@strawhat-spec](https://github.com/strawhat-spec) · **Repo:** [business-leads-extractor](https://github.com/strawxhat_07/business-leads-extractor)
 
 ---
 
